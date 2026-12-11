@@ -889,3 +889,10 @@ npm run typecheck      # TypeScript 类型检查
 ## License
 [MIT](LICENSE) — see [NOTICE](NOTICE) for third-party attributions.
 See [USE\_RESTRICTIONS.md](USE_RESTRICTIONS.md) and [SECURITY.md](SECURITY.md).
+
+
+## ✨ Contributors
+Thanks to all people who contributed to this project!
+[![Contributors](https://contrib.rocks/image?repo=TimoRothem/momo-code)](https://github.com/TimoRothem/momo-code/graphs/contributors)
+## 📄 License
+MIT
