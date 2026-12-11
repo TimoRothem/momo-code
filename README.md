@@ -896,3 +896,28 @@ Thanks to all people who contributed to this project!
 [![Contributors](https://contrib.rocks/image?repo=TimoRothem/momo-code)](https://github.com/TimoRothem/momo-code/graphs/contributors)
 ## 📄 License
 MIT
+
+
+## Support
+
+### Supported Versions
+| Version | Supported Until |
+|---------|----------------|
+| v1.x | 2026-06-01 |
+| v2.x | 2027-01-01 |
+| v3.x (future) | TBD |
+
+### How to get help
+1. Check [FAQ](#faq) and [Troubleshooting](#troubleshooting)
+2. Search [existing issues](https://github.com/TimoRothem/momo-code/issues)
+3. Ask in [Discord](https://discord.gg/momo-code) (fastest)
+4. Open a [GitHub Issue](https://github.com/TimoRothem/momo-code/issues/new)
+5. Email support@example.com (enterprise)
+
+### Response Times
+| Severity | Target Response |
+|----------|----------------|
+| Critical (data loss) | 1 hour |
+| High (prod broken) | 4 hours |
+| Medium (feature broken) | 1 business day |
+| Low (question) | 3 business days |
